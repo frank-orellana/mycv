@@ -79,7 +79,7 @@ const cv_es: CV = {
 			},
 			web: {
 				name: 'Mapas Covid El Salvador',
-				url: 'https://www.facebook.com/share/v/1CfysHAoCF/',
+				url: 'https://frank-orellana.github.io/covid-maps-sv/',
 				icon: 'fas fa-globe'
 			}
 		},
@@ -240,7 +240,7 @@ const cv_en: CV = {
 			},
 			web: {
 				name: 'Covid Maps El Salvador',
-				url: 'https://www.facebook.com/share/v/1CfysHAoCF/',
+				url: 'https://frank-orellana.github.io/covid-maps-sv/',
 				icon: 'fas fa-globe'
 			}
 		},
