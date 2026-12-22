@@ -74,7 +74,7 @@ const cv_es: CV = {
 			name: 'Mapas Covid El Salvador', description: 'Mapa y gráficos interactivos con detalle de casos Covid históricos, desarrollado con JS/TS, REST API, NodeJs, VueJs, Express, TypeORM, Charts.js ', duration: '2020 - Current',
 			repo: {
 				name: 'Github',
-				url: 'https://github.com/tritiumcl/covid-maps-sv',
+				url: 'https://github.com/frank-orellana/covid-maps-sv',
 				icon: 'fab fa-github'
 			},
 			web: {
@@ -235,7 +235,7 @@ const cv_en: CV = {
 			name: 'Covid Maps El Salvador (archived)', description: 'Interactive maps and charts showing historical Covid cases by region; developed as a public data visualization project using JS/TS, REST APIs, Node.js and Vue.js.', duration: '2020 - 2021',
 			repo: {
 				name: 'Github',
-				url: 'https://github.com/tritiumcl/covid-maps-sv',
+				url: 'https://github.com/frank-orellana/covid-maps-sv',
 				icon: 'fab fa-github'
 			},
 			web: {
