@@ -100,7 +100,7 @@ const cv_es: CV = {
 				icon: 'fab fa-github'
 			},
 			web: {
-				url: 'https://tritium.cl/diff-viewer/diffviewer.html',
+				url: 'https://frank-orellana.github.io/diff-viewer/',
 				icon: 'fas fa-globe'
 			}
 		},
@@ -261,7 +261,7 @@ const cv_en: CV = {
 				icon: 'fab fa-github'
 			},
 			web: {
-				url: 'https://tritium.cl/diff-viewer/diffviewer.html',
+				url: 'https://frank-orellana.github.io/diff-viewer/',
 				icon: 'fas fa-globe'
 			}
 		},
