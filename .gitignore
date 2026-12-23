@@ -6,3 +6,5 @@ dist-ssr
 
 .scannerwork
 coverage
+dist
+.vite-ssg-temp

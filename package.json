@@ -3,11 +3,11 @@
   "version": "2.0.0",
   "description": "",
   "type": "module",
+  "packageManager": "pnpm@12.29.0",
   "scripts": {
     "dev": "vite",
     "build": "vite-ssg build",
     "preview": "vite preview",
-    "deploy": "./deploy.sh $(git branch --show-current)",
     "test": "vitest",
     "coverage": "vitest run --coverage",
     "sonar": "pnpm coverage && npx sonar-scanner -Dsonar.login=%SONAR%"

@@ -22,13 +22,8 @@ pnpm build
 
 Then show preview for `dist/index.html` to check the distribution version.
 
-To build and deploy to github pages, run (need to be in a clean git state)
-```bash
-pnpm run deploy
-
-# OR
-./deploy.sh main
-```
+### Deploy to GitHub Pages
+Push to `main`. GitHub Actions ([deploy.yml](.github/workflows/deploy.yml)) runs the tests, builds the site and publishes it, so there is nothing to build or commit by hand. Check the Actions tab to see the result.
 
 To run sonarqube
 ```bash
